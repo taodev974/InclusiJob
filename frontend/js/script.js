@@ -36,54 +36,68 @@ async function analyser() {
   const data = await response.json();
   console.log(data);
 
-  document.querySelector("#resultat").innerHTML = `
-  <p>
-    <div class="container-score">
-    <div>
-    <strong>Inclusivité :</strong> 
-    </div>
-    <span class="appreciation" style="color: ${couleurScore(data.score)};">
-    ${appreciation(data.score)}
-    </span>
-    <strong>Score :</strong>
-    <div class="score">
-    ${data.score}/100 
-      </div>
-    </div>
-    <br>
-    <div class="status-bar">
-      <span style="width:${data.score}%;
-      background-color: ${couleurScore(data.score)};" class="status">
+  document.querySelector("#resultat").innerHTML = resultat.innerHTML = `
+    
+<div class="dashboard">
+    <div class="stat-card">
+      <span class="stat-value">
+        <span class="score-value style="color:${couleurScore(data.score)}">   
+         ${data.score}/100
+        </span>
+      </span>
+      <span class="stat-label">
+          Score
       </span>
     </div>
-  </p>
-<div class="criteres">
-  <p>
-  🛑 <strong>Risques d'exclusion détectés :</strong> 
-</p>
-  <ol>
-  
-  ${data.problemes
-    .map(
-      (
-        p,
-        index,
-      ) => `<li><span style="background-color: none; color: red; padding: 0.2em 0.4em; border-radius: 5px;">
-    ${data.criteres[index]}</span> : ${p}</li>`,
-    )
-    .join("")}
-  </ol>
+    <div class="stat-card">
+      <span class="stat-value">
+        <span class="risque-value">    
+          ${data.problemes.length}
+        </span>
+      </span>
+        <span class="stat-label">
+            Risques détectés
+      </span>
+    </div>
+    <div class="stat-card">
+    <span class="stat-value">   
+      <span class="suggestion-value">
+            ${data.suggestions.length}
+        </span>
+      </span>
+      <span class="stat-label">
+            Suggestions
+      </span>
+    </div>
 </div>
-<br>
-<div class="suggestions">
-<p>
- 💡 <strong>Recommandations :</strong>
-</p>
-  <ol>
-    ${data.suggestions.map((s) => `<li>${s}</li>`).join("")}
-  </ol>
+
+<div class="result-grid">
+    <div class="result-card">
+        <h3>⚠️ Critères détectés</h3>
+
+
+${
+  data.criteres.length
+    ? `  
+        <ol>
+          ${data.criteres.map((critere) => `<li>${critere}</li>`).join("")}
+        </ol>
+     `
+    : `<p>✅ Aucun critère problématique détecté</p>`
+}
+    </div>
+
+
+    <div class="result-card">
+        <h3>💡 Suggestions</h3>
+        <ol>
+        ${data.suggestions.map((suggestion) => `<li>${suggestion}</li>`).join("")}
+        </ol>
+    </div>
+   
 </div>
-  `;
+
+`;
 }
 
 // Nous recherchons un développeur disponible immédiatement pour rejoindre notre jeune équipe dynamique.

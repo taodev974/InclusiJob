@@ -1,60 +1,105 @@
 .analyse {
-  padding: 80px 20px;
+  padding: 1em 20px;
   display: flex;
-  justify-content: center;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
 }
 .analyse-card {
   width: min(100%, 900px);
   background: white;
-  padding: 40px;
-  border-radius: 32px;
+  padding: 1em 20px;
+  border-radius: 15px;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
-analyse-tag {
-  display: inline-block;
-
-  padding: 8px 16px;
-
-  border-radius: 25px;
-
-  background: #dbeafe;
-
-  color: #2563eb;
-
-  font-weight: 600;
-
-  margin-bottom: 20px;
+.hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 35%;
+  border-radius: 15px;
+  padding: 1em 20px;
+  font-size: 14px;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 168, 0.4),
+    rgba(0, 100, 200, 0.2)
+  );
 }
-.analyse-card h2 {
-  margin-top: 0;
+.cercle-coche {
+  background-color: rgb(7, 64, 135);
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  padding: 0.1em 0.3em;
+  color: #7da0eb;
+  font-weight: bold;
+}
+.hero-features h3 {
+  font-weight: bold;
+  color: darkblue;
+}
+.hero-features p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+.point-avantage {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-radius: 15px;
+  padding: 0 20px 0em 40px;
 
-  font-size: 2rem;
+  font-size: 14px;
+}
+.analyse-card h3 {
+  margin: 0;
+  padding: 0;
+}
+
+.hero-features h3 {
+  margin: 0;
+  padding: 0;
 }
 .analyse-card p {
   color: #64748b;
-  font-size: 1.1rem;
-  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.recommandation {
+  font-style: italic;
+  color: darkblue;
 }
 #offre {
   width: 100%;
-  min-height: 250px;
+  height: 10vh;
   padding: 20px;
   border-radius: 16px;
   border: 1px solid #cbd5e1;
-  font-size: 1rem;
+  /* font-size: 1rem; */
   resize: vertical;
 }
 .analyse-actions {
   display: flex;
-  justify-content: flex-end;
-  gap: 15px;
-  margin-top: 20px;
+  justify-content: space-between;
+  padding: 0;
 }
 .secondary-btn {
   background: white;
   border: 1px solid #cbd5e1;
   border-radius: 12px;
   padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.secondary-btn:hover {
+  transform: translateY(-2px);
+  background: #2563eb;
+  color: white;
 }
 #btn {
   background: #2563eb;
@@ -62,4 +107,13 @@ analyse-tag {
   border: none;
   border-radius: 12px;
   padding: 12px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background: #1d4ed8;
+  color: white;
+  transform: translateY(-2px);
 }

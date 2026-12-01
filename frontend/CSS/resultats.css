@@ -1,0 +1,46 @@
+.resultats {
+  padding: 0em 20px;
+  border: 0px solid #e11111;
+  border-radius: 20px;
+  background: white;
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.stat-card {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.stat-value {
+  display: block;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+.score-value {
+  color: #2563eb;
+}
+
+.risque-value {
+  color: #f59e0b;
+}
+.suggestion-value {
+  color: #10b981;
+}
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+}
+.result-card {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
