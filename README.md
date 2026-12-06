@@ -3,7 +3,7 @@
 ## Aperçu
 
 ![Accueil InclusiJob](docs/accueil.png)
-![Accueil InclusiJob](docs/dashboard.png)
+![Dashboard InclusiJob](docs/dashboard.png)
 
 ---
 
