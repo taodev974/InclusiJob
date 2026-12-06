@@ -34,6 +34,7 @@ def analyse(offre: Offre):
     problemes = []
     suggestions = []
     criteres = []
+   
 
     for critere, details in CRITERES.items():
         if critere in texte:

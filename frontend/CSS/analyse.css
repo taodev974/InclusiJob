@@ -4,23 +4,37 @@
   flex-direction: row;
   justify-content: space-between;
   gap: 20px;
+  /* background-color: #1d4ed8; */
+  font-family: inter, sans-serif;
 }
 .analyse-card {
   width: min(100%, 900px);
   background: white;
   padding: 1em 20px;
-  border-radius: 15px;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  justify-content: space-between;
+  gap: 1em;
+  border: 1px solid rgb(203, 213, 225, 0.5);
+  height: auto;
+  font-family: inter, sans-serif;
+}
+.analyse-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+  font-family: inter, sans-serif;
 }
 .hero-features {
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
   display: flex;
   flex-direction: column;
+  border: 1px solid rgb(203, 213, 225, 0.5);
   gap: 12px;
-  width: 35%;
-  border-radius: 15px;
+  width: 38%;
+  border-radius: 8px;
   padding: 1em 20px;
   font-size: 14px;
   background: linear-gradient(
@@ -40,10 +54,10 @@
 }
 .hero-features h3 {
   font-weight: bold;
-  color: darkblue;
+  color: #1f4d90;
 }
 .hero-features p {
-  color: #64748b;
+  color: #1f4d90;
   font-size: 14px;
   margin: 0;
 }
@@ -53,6 +67,7 @@
   gap: 5px;
   border-radius: 15px;
   padding: 0 20px 0em 40px;
+  color: #1f4d90;
 
   font-size: 14px;
 }
@@ -68,20 +83,25 @@
 .analyse-card p {
   color: #64748b;
   font-size: 14px;
+  font-family: inter, sans-serif;
 }
 
 .recommandation {
   font-style: italic;
-  color: darkblue;
+  color: #1f4d90;
+  font-family: inter, sans-serif;
 }
 #offre {
   width: 100%;
-  height: 10vh;
+  height: min(100%, 200px);
   padding: 20px;
-  border-radius: 16px;
-  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  border: 1px solid rgb(203, 213, 225, 0.5);
   /* font-size: 1rem; */
   resize: vertical;
+  color: #64748b;
+  font-family: inter, sans-serif;
+  background-color: rgb(240, 240, 240, 0.1);
 }
 .analyse-actions {
   display: flex;
@@ -90,11 +110,14 @@
 }
 .secondary-btn {
   background: white;
-  border: 1px solid #cbd5e1;
-  border-radius: 12px;
+  border: 1px solid rgb(203, 213, 225, 0.5);
+  border-radius: 8px;
   padding: 12px 20px;
   cursor: pointer;
   transition: 0.3s;
+  background-color: rgb(240, 240, 240, 0.1);
+  color: #64748b;
+  font-family: inter, sans-serif;
 }
 .secondary-btn:hover {
   transform: translateY(-2px);
@@ -105,11 +128,12 @@
   background: #2563eb;
   color: white;
   border: none;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 12px 20px;
   cursor: pointer;
   text-decoration: none;
   transition: 0.3s;
+  font-family: inter, sans-serif;
 }
 
 #btn:hover {

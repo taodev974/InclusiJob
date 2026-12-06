@@ -49,7 +49,6 @@
     </header>
     <section class="hero">
       <div class="hero-content">
-        <!-- <span class="hero-tag"> Recrutement inclusif </span> -->
         <h2>
           L'IA au service d'un<br />
           recrutement
@@ -85,7 +84,7 @@
             height="24"
             viewBox="0 0 24 24"
             fill="none"
-            stroke="darkblue"
+            stroke="#2563eb"
             stroke-width="2"
             aria-label="Fichier texte"
           >
@@ -110,7 +109,7 @@
 
         <div class="analyse-actions">
           <button class="secondary-btn" id="btn-importDoc">
-            Importer un document
+            Ou importer un fichier
           </button>
 
           <button id="btn">Analyser l'offre</button>
@@ -156,11 +155,30 @@
       </div>
     </section>
     <section class="resultats" id="resultats">
-      <div class="resultats-header" id="resultats">
-        <h2>Résultats de l'analyse</h2>
-        <p>Voici l'évaluation de l'inclusivité de votre offre.</p>
+      <div class="resultat-card">
+        <div class="resultats-header">
+          <h3>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="#2563eb"
+              aria-hidden="true"
+            >
+              <rect x="3" y="12" width="4" height="20" rx="1"></rect>
+              <rect x="10" y="6" width="4" height="20" rx="1"></rect>
+              <rect x="17" y="9" width="4" height="20" rx="1"></rect>
+            </svg>
+            Résultats de l'analyse
+          </h3>
+          <p>
+            Voici l'évaluation de l'inclusivité de votre offre d'emploi et nos
+            recommandations.
+          </p>
+        </div>
+
+        <div id="resultat"></div>
       </div>
-      <div id="resultat"></div>
     </section>
     <script src="./js/script.js"></script>
   </body>
