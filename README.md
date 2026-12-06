@@ -6,9 +6,14 @@ Née lors du HIAckathon Inclusif Bordeaux et poursuivie comme projet personnel.
 
 ## Aperçu
 
+<h3>Page d'accueil</h3>
 <p align="center">
   <img src="docs/accueil.png" width="900" alt="Accueil InclusiJob">
-  <img src="docs/dashboard.png" width="900" alt="Dashboard InclusiJob">
+</p>
+ 
+<h3>Dashboard des résultats</h3>
+<p align="center">
+<img src="docs/dashboard.png" width="900" alt="Dashboard InclusiJob">
 </p>
 
 ---
