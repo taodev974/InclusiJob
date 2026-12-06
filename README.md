@@ -1,24 +1,29 @@
 # 🚀 InclusiJob
 
-![alt text](image-1.png)
+## Aperçu
+
+![Accueil InclusiJob](docs/accueil.png)
+![Accueil InclusiJob](docs/dashboard.png)
+
+---
 
 ## Présentation
 
-InclusiJob est un prototype développé dans le cadre du **HIAckathon Inclusif Bordeaux**.
+InclusiJob est une application web d'aide à la rédaction d'offres d'emploi plus inclusives.
 
-L'application aide les recruteurs à identifier certaines formulations potentiellement excluantes dans leurs offres d'emploi afin de favoriser un recrutement plus inclusif.
+Né lors du **HIAckathon Inclusif Bordeaux**, le projet a ensuite été poursuivi comme projet personnel afin d'explorer les enjeux du recrutement inclusif, de l'expérience utilisateur et de l'intelligence artificielle appliquée aux ressources humaines.
 
-L'objectif n'est pas de juger une offre, mais d'attirer l'attention sur certains critères pouvant réduire la diversité des candidatures ou constituer un frein pour certains profils.
+L'application analyse automatiquement une offre d'emploi, détecte certaines formulations potentiellement excluantes et propose des recommandations pour améliorer l'accessibilité et l'inclusivité du texte.
 
 ---
 
 ## Fonctionnalités
 
-### Analyse d'une offre d'emploi
+### 📄 Analyse d'une offre d'emploi
 
 L'utilisateur colle une offre d'emploi dans l'application.
 
-Le système analyse automatiquement le contenu et détecte différents critères potentiellement problématiques :
+Le moteur d'analyse détecte automatiquement plusieurs formulations susceptibles de limiter la diversité des candidatures :
 
 - Jeune équipe dynamique
 - Disponible immédiatement
@@ -30,41 +35,55 @@ Le système analyse automatiquement le contenu et détecte différents critères
 
 ---
 
-### Score d'inclusivité
+### 📊 Score d'inclusivité
 
-Un score sur 100 est calculé afin d'évaluer le niveau global d'inclusivité de l'offre.
+InclusiJob calcule un score compris entre 0 et 100 afin d'évaluer le niveau global d'inclusivité de l'offre.
 
-Exemples :
+| Score    | Évaluation      |
+| -------- | --------------- |
+| 90 - 100 | ✅ Excellent    |
+| 70 - 89  | 🟡 À améliorer  |
+| < 70     | 🔴 Peu inclusif |
 
-- 🟢 90 à 100 : Excellent
-- 🟡 70 à 89 : À améliorer
-- 🔴 Moins de 70 : Peu inclusif
-
----
-
-### Identification des risques
-
-Pour chaque critère détecté, l'application affiche :
-
-- le terme identifié ;
-- le risque potentiel associé ;
-- son impact sur le score.
+Le score est visualisé à l'aide d'une jauge SVG dynamique.
 
 ---
 
-### Recommandations
+### ⚠️ Détection des points de vigilance
 
-InclusiJob propose également des recommandations permettant d'améliorer la rédaction de l'offre.
+Pour chaque formulation détectée, l'application affiche :
+
+- Le critère identifié
+- Le risque potentiel associé
+- Son impact sur le score global
+
+---
+
+### 💡 Recommandations d'amélioration
+
+InclusiJob génère des suggestions permettant de reformuler l'offre afin de la rendre plus inclusive.
 
 Exemple :
 
 **Critère détecté**
 
-Langue maternelle française
+> Langue maternelle française
 
 **Suggestion**
 
-Préciser le niveau de français réellement nécessaire pour le poste.
+> Préciser le niveau de maîtrise du français réellement nécessaire pour le poste.
+
+---
+
+### 📱 Interface Responsive
+
+L'interface s'adapte automatiquement :
+
+- Desktop
+- Tablette
+- Mobile
+
+afin de conserver une expérience utilisateur cohérente sur tous les supports.
 
 ---
 
@@ -74,7 +93,8 @@ Préciser le niveau de français réellement nécessaire pour le poste.
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript Vanilla
+- SVG dynamique
 
 ### Backend
 
@@ -89,13 +109,45 @@ Préciser le niveau de français réellement nécessaire pour le poste.
 
 ---
 
+## Structure du projet
+
+```text
+InclusiJob
+│
+├── backend
+│   ├── main.py
+│   ├── criteres.json
+│   └── requirements.txt
+│
+├── frontend
+│   ├── index.html
+│   │
+│   ├── css
+│   │   ├── variables.css
+│   │   ├── base.css
+│   │   ├── header.css
+│   │   ├── hero.css
+│   │   ├── analyse.css
+│   │   ├── resultats.css
+│   │   └── responsive.css
+│   │
+│   ├── js
+│   │   └── script.js
+│   │
+│   └── assets
+│
+└── README.md
+```
+
+---
+
 ## Fonctionnement
 
 ```text
 Offre d'emploi
        │
        ▼
-Frontend HTML / JavaScript
+Frontend HTML / CSS / JavaScript
        │
        ▼
 Requête Fetch
@@ -107,42 +159,81 @@ API FastAPI
 Moteur d'analyse
        │
        ▼
-Score + Risques + Suggestions
+Score + Critères + Suggestions
        │
        ▼
-Interface utilisateur
+Dashboard de résultats
 ```
 
 ---
 
-## Limites actuelles
+## Concepts techniques mis en œuvre
 
-La version actuelle repose sur un système de règles métier définies dans le code Python.
+### Développement Frontend
 
-L'analyse est réalisée à partir de critères prédéfinis et ne repose pas encore sur un modèle d'intelligence artificielle générative.
+- Responsive Design
+- Flexbox
+- CSS Grid
+- Design System
+- Architecture CSS modulaire
+- SVG dynamique
+- Manipulation du DOM
+
+### Développement Backend
+
+- API REST FastAPI
+- Routes HTTP POST
+- Sérialisation JSON
+- Analyse métier basée sur des règles
+
+### Architecture logicielle
+
+- Séparation Frontend / Backend
+- Communication asynchrone
+- Découplage de l'interface et du moteur métier
+
+### Outils
+
+- Git
+- GitHub
+- Branches de fonctionnalités
+- Versionnement
 
 ---
 
 ## Évolutions envisagées
 
-- Intégration d'un LLM (GPT, Mistral, Llama...)
-- Analyse contextuelle plus avancée
-- Reformulation automatique des offres
-- Export PDF des résultats
-- Tableau de bord RH
+### Court terme
+
+- Import PDF
+- Import DOCX
+- Export PDF du rapport d'analyse
+- Animations UI
+
+### Moyen terme
+
 - Historique des analyses
+- Comptes utilisateurs
 - Statistiques d'inclusivité
+
+### Long terme
+
+- Intégration d'un LLM local (Ollama / Phi)
+- Reformulation automatique des offres
+- Génération de recommandations contextualisées
+- PostgreSQL
+- RAG avec pgvector
 
 ---
 
 ## Objectif
 
-Favoriser la création d'offres d'emploi plus accessibles, plus inclusives et plus compréhensibles pour tous les candidats.
+Contribuer à la création d'offres d'emploi plus accessibles, plus inclusives et plus compréhensibles afin d'élargir les opportunités professionnelles au plus grand nombre.
 
 ---
 
 ## Auteur
 
-Tony Payet
+**Tony Payet**
 
-Projet réalisé dans le cadre du HIAckathon Inclusif Bordeaux.
+Projet initié lors du HIAckathon Inclusif Bordeaux puis poursuivi comme projet personnel d'apprentissage et d'expérimentation autour du développement web, de l'UX/UI et de l'intelligence artificielle.
