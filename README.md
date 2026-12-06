@@ -1,9 +1,15 @@
 # 🚀 InclusiJob
 
+Application web d'aide à la rédaction d'offres d'emploi plus inclusives.
+
+Née lors du HIAckathon Inclusif Bordeaux et poursuivie comme projet personnel.
+
 ## Aperçu
 
-![Accueil InclusiJob](docs/accueil.png)
-![Dashboard InclusiJob](docs/dashboard.png)
+<p align="center">
+  <img src="docs/accueil.png" width="900" alt="Accueil InclusiJob">
+  <img src="docs/dashboard.png" width="900" alt="Dashboard InclusiJob">
+</p>
 
 ---
 
